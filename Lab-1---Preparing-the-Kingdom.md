@@ -29,4 +29,19 @@
 #### Win11
 * ![image](https://github.com/user-attachments/assets/953dc324-cf86-47b8-a966-9ff37841af0c)
 ### Deliverable 2
+#### GOAD-DC01
+* ![{A3A3FA8B-A1DD-447A-A4E0-8343D2C3FA0A}](https://github.com/user-attachments/assets/e9e0740f-f9a6-4b3e-86d8-9dcf106ba4e0)
+#### GOAD-DC02
+* ![{655E6F8D-0D1A-43EA-BA0E-7A0C91C7AC69}](https://github.com/user-attachments/assets/48af9bf6-69cb-4bfb-b723-b3b0f91175c9)
+#### GOAD-DC03
+* ![{D72F9423-73B8-42E4-86D4-6B7DF36E0AC5}](https://github.com/user-attachments/assets/f861285c-81c9-4c90-bf75-991a6a59947e)
+#### GOAD-SRV02
+* ![{13E23528-2C72-4402-A573-D1A78076F615}](https://github.com/user-attachments/assets/94dd0f3d-7e9a-4ff3-b84e-977e667ddb4b)
+#### GOAD-SRV03
+* ![{B0A56D0F-613C-4B21-B8CB-39653CBC69A5}](https://github.com/user-attachments/assets/74b84f4c-1d0e-418b-b658-e37640c480b1)
+#### kali
+* 
+#### ubuntu
+* 
+#### Win11
 ### Deliverable 3
