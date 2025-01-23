@@ -28,7 +28,7 @@
 * ![image](https://github.com/user-attachments/assets/93de8d99-5e66-4244-b141-28816be41af2)
 #### Win11
 * ![image](https://github.com/user-attachments/assets/953dc324-cf86-47b8-a966-9ff37841af0c)
-### Deliverable 2
+### Deliverable 2 - Verify Sysmon Install w/ Sysmon Configs
 #### GOAD-DC01
 * ![{A3A3FA8B-A1DD-447A-A4E0-8343D2C3FA0A}](https://github.com/user-attachments/assets/e9e0740f-f9a6-4b3e-86d8-9dcf106ba4e0)
 #### GOAD-DC02
@@ -39,9 +39,6 @@
 * ![{13E23528-2C72-4402-A573-D1A78076F615}](https://github.com/user-attachments/assets/94dd0f3d-7e9a-4ff3-b84e-977e667ddb4b)
 #### GOAD-SRV03
 * ![{B0A56D0F-613C-4B21-B8CB-39653CBC69A5}](https://github.com/user-attachments/assets/74b84f4c-1d0e-418b-b658-e37640c480b1)
-#### kali
-* 
-#### ubuntu
-* 
 #### Win11
+* ![{F761D3CA-DF5D-4122-A222-6477FFF68643}](https://github.com/user-attachments/assets/d5b0add0-57f5-41cc-936d-b13b7c5be4ef)
 ### Deliverable 3
