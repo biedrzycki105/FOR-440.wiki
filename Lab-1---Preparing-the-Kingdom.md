@@ -17,6 +17,7 @@
 #### GOAD-DC02
 * ![image](https://github.com/user-attachments/assets/bd205ba9-a4c0-4783-b5b0-6d8aa76d87a1)
 #### GOAD-DC03
+* ![image](https://github.com/user-attachments/assets/0f340423-99dd-4e03-9342-730cae8c69e3)
 #### GOAD-SRV02
 * ![image](https://github.com/user-attachments/assets/138c6aa2-3578-4b4d-903e-483b664cb5f1)
 #### GOAD-SRV03
