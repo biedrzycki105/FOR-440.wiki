@@ -41,4 +41,6 @@
 * ![{B0A56D0F-613C-4B21-B8CB-39653CBC69A5}](https://github.com/user-attachments/assets/74b84f4c-1d0e-418b-b658-e37640c480b1)
 #### Win11
 * ![{F761D3CA-DF5D-4122-A222-6477FFF68643}](https://github.com/user-attachments/assets/d5b0add0-57f5-41cc-936d-b13b7c5be4ef)
-### Deliverable 3
+### Deliverable 3 - Verify Velociraptor is Running
+* ![{1BF17DD2-8A1B-4EA4-8DAE-A0CA9F630C8E}](https://github.com/user-attachments/assets/b110239e-e617-494b-9636-bdd69ea20367)
+
