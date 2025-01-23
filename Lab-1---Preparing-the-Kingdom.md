@@ -1,16 +1,16 @@
 # Preparing the Kingdom
 
 ## The Kingdom
-|VM|FQDN|IPv4|
+|VM|hostname|IPv4|
 |---|---|---|
-|GOAD-DC01|||
-|GOAD-DC02|||
-|GOAD-DC03|||
-|GOAD-SRV02|||
-|GOAD-SRV03|||
-|kali|||
-|ubuntu|||
-|Win11|||
+|GOAD-DC01|kingslanding|192.168.56.10|
+|GOAD-DC02|winterfell|192.168.56.11|
+|GOAD-DC03|meereen|192.168.56.12|
+|GOAD-SRV02|castelblack|192.168.56.22|
+|GOAD-SRV03|braavos|192.168.56.23|
+|kali|kali|192.168.56.50|
+|ubuntu|linuxa|192.168.56.201|
+|Win11|client|192.168.56.202|
 ### Deliverable 1 - Proof of access to all VMs
 #### GOAD-DC01
 * ![image](https://github.com/user-attachments/assets/f4b70e60-c398-4ede-bd33-10ba219187df)
