@@ -42,5 +42,15 @@ profiles generate --save ~/Public/beacon1.exe windows-beacon
 * ![{D65C92ED-9B1B-467E-95B8-7F57902B3396}](https://github.com/user-attachments/assets/e1bbed77-167d-43f4-8140-10c740c1cc92)
 ### Deliverable 2.2
 * ![{38D0AF31-7740-4C25-8143-0600289E1D72}](https://github.com/user-attachments/assets/a1d2f6f9-73d5-4620-84b3-bbbf81c5d62d)
+```
+sudo python3 -m http.server 80
+sudo mkdir /var/www/html/files
+sudo cp ~/Public/*.exe /var/www/html/files
+sudo chmod -R 755 /var/www/html/files/
+ls -lha /var/www/html/files/
+```
+* ![{D93EDAE0-7C8C-4BBB-A101-A17530FBE9A6}](https://github.com/user-attachments/assets/db95fa57-ec8e-4331-9b8a-4203e024ed3c)
+* ![{B18A71FB-D637-4CC8-8E93-AC5BC0EE9D5E}](https://github.com/user-attachments/assets/f3a58d98-706b-4334-9288-038f1d08f32c)
+
 
 
