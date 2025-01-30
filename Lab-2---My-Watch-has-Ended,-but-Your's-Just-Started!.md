@@ -73,6 +73,9 @@ export PATH
 * ![image](https://github.com/user-attachments/assets/5adbf558-2d82-43d3-b635-ac427cb79ef0)
 
 ### Deliverable 2.5
+* `cat dns.log |  uid duration id.orig_h id.orig_p id.resp_h id.resp_p proto query answers`
+* ![image](https://github.com/user-attachments/assets/7afda773-dff6-4db9-bfe9-bedc371ad9ee)
+
 ## Configuring Zeek using ZeekControl
 ### Deliverable 3.1
 ### Deliverable 3.1
