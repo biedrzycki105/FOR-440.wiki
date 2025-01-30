@@ -99,6 +99,9 @@ export PATH
 
 ## Using Zeek Scripts
 ### Deliverable 4.1
+* After running `sudo /opt/zeek/bin/zeek –Cr 2018-05-24-Trickbot-infection-in-AD-environment.pcap extract-all-files.zeek`, the following files were created after parsing data from the pcap file
+  * ![image](https://github.com/user-attachments/assets/e95f445a-93cb-4d88-b473-d3518ff5ff46)
+
 ### Deliverable 4.2
 ### Deliverable 4.3
 ## Traffic Analysis using Zeek & Friends!
