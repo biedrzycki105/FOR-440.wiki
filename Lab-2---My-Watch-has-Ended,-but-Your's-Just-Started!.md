@@ -20,7 +20,11 @@ export PATH
 ### Deliverable 1.1
 * ![image](https://github.com/user-attachments/assets/c242ab9c-31b2-4f19-86a4-1a6ca9e94458)
 ## Capturing and Analyzing Network Traffic
+### On Ubuntu
+* `sudo /opt/zeek/bin/zeek -i ens192 –C -w goad.pcap`
+* Generate some traffic by pinging and curling various domains, and perhaps downloading something like the Sysinternals Suite
 ### Deliverable 2.1
+* ![image](https://github.com/user-attachments/assets/aed10c3d-d77a-4a90-8541-a7142f43ec0e)
 ### Deliverable 2.2
 ### Deliverable 2.3
 ### Deliverable 2.4
