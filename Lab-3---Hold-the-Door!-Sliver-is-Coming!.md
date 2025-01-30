@@ -49,9 +49,14 @@ sudo cp ~/Public/*.exe /var/www/html/files
 sudo chmod -R 755 /var/www/html/files/
 ls -lha /var/www/html/files/
 ```
+## Playing the Victim
+* Turn off Windows Security on the GOAD-DC01 VM and download and run the implant from the web server hosted on the Kali box. This will create a session with the Sliver Server.
 * ![{D93EDAE0-7C8C-4BBB-A101-A17530FBE9A6}](https://github.com/user-attachments/assets/db95fa57-ec8e-4331-9b8a-4203e024ed3c)
 * ![{B18A71FB-D637-4CC8-8E93-AC5BC0EE9D5E}](https://github.com/user-attachments/assets/f3a58d98-706b-4334-9288-038f1d08f32c)
-### Deliverable 2.3
+## Interacting with Our Sessions
+* Activate the MTLS Listener with the Sliver command `mtls`
+* Use the `sessions` command to list the sessions available and use `use <session-id>` to start a shell using that session
+### Deliverable 3.1
 * ![{3C823312-657F-4679-B95E-1700C9F165FC}](https://github.com/user-attachments/assets/1590b47b-4694-4bc3-be0d-e84bb1cb9756)
 
 
