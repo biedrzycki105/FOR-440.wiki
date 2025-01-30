@@ -58,7 +58,9 @@ ls -lha /var/www/html/files/
 * Use the `sessions` command to list the sessions available and use `use <session-id>` to start a shell using that session
 ### Deliverable 3.1
 * ![{3C823312-657F-4679-B95E-1700C9F165FC}](https://github.com/user-attachments/assets/1590b47b-4694-4bc3-be0d-e84bb1cb9756)
-
-
+## PPID Spoofing
+* On Sliver, use the `ps` command to locate `explorer.exe`. We are going to find its PID and spoof it so that the process we execute appears to have explorer.exe as its Parent Process, rather than our implant. We want our implant to go unnoticed, and if our implant starts running different applications, that will raise suspicion. 
+* ![{467938E4-7FFC-4827-8F46-CD8DF8F6FA33}](https://github.com/user-attachments/assets/3e607fc7-5c18-449a-895e-ebfc5c82b75f)
+* ![{3A9F551F-77DD-401C-A8E1-154C9CA24249}](https://github.com/user-attachments/assets/30035202-0946-489b-8273-fa11461ed0f3)
 
 
