@@ -26,13 +26,44 @@ export PATH
 ### Deliverable 2.1
 * ![image](https://github.com/user-attachments/assets/aed10c3d-d77a-4a90-8541-a7142f43ec0e)
 ### Deliverable 2.2
-* **conn.log:** Records connection information including, but not limited to the connection source IP and port, the services and protocols used, source packet and response packet size in bytes, connection state, and more.
-* **dns.log:** Shows similar information as conn.log, but focuses on DNS service communications. Information included in this log that isn’t included in the conn.log are the DNS queries, as well as their query and response codes, types, names, and classes.
-* **files.log:** Extracts content from network traffic and writes as a file. The only entry in my file at the moment is an HTTP packet, and I assume that the information in this entry pertains to the web content. The filename column is blank, so I will have to experiment more with something like FTP to see if I can get more information.
-* **http.log:** Contains information relating to HTTP requests and responses. I can see the HTTP version used, the status codes and messages, the request and response body lengths, and more. 
-* **ntp.log:** Information related to connections to an NTP server. I assume this is useful information more for troubleshooting a server that may go down, rather than anything relating to offensive security, but I could be wrong. I would mainly use this to make sure my server’s NTP service is operating as it is supposed to be.
+* **conn.log:** 
+  * Records connection information including, but not limited to the connection source IP and port, the services and protocols used, source packet and response packet size in bytes, connection state, and more.
+* **dce_rpc:**
+  * pass
+* **dns.log:** 
+  * Shows similar information as conn.log, but focuses on DNS service communications. Information included in this log that isn’t included in the conn.log are the DNS queries, as well as their query and response codes, types, names, and classes.
+* **kerberos.log:**
+  * pass
+* **packet_filter.log:** 
+  * pass
+* **reporter.log:** 
+  * pass
+* **smb_mapping.log:** 
+  * pass
 
 ### Deliverable 2.3
+* **ts:** The timestamp of the packet
+* **uid:** Unique ID given to a packet so that the same packet can be recorded and identified across different Zeek files.
+* **id.orig_h:** Originating host IP address
+* **id.orig_p:** Originating host port
+* **id.resp_h:** Responding host IP address
+* **id.resp_p:** Responding host port
+* **proto:** Protocol used (TCP/UDP)
+* **service:** Application layer protocol used (HTTP, DNS, etc.)
+* **duration:** Duration of the connection
+* **orig_bytes:** Number of bytes sent by the originating host
+* **resp_bytes:** Number of bytes sent by the responding host
+* **conn_state:** State of the connection
+* **local_orig:** Whether the originator is local (T/F)
+* **local_resp:** Whether the responder is local(T/F)
+* **missed_bytes:** Number of bytes missed in the connection
+* **history:** Connection history indicating state transitions
+* **orig_pkts:** Number of packets sent by the originating host
+* **orig_ip_bytes:** Number of IP layer bytes sent by the originating host
+* **resp_pkts:** Number of packets sent by the responding host
+* **resp_ip_bytes:** Number of IP layer bytes sent by the responding host
+* **tunnel_parents:** Identifies parent tunnel connections
+
 ### Deliverable 2.4
 ### Deliverable 2.5
 ## Configuring Zeek using ZeekControl
