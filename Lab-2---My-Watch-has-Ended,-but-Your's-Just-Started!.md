@@ -16,7 +16,7 @@ mkdir ~/traffic
 PATH=$PATH:/opt/zeek/bin
 export PATH
 ```
-* The above steps added the path to all the Zeek commands to the $PATH environment variable so that the system will know where to find the commands without having to type `/opt/zeek/bin` every time we want to use Zeek
+* The above steps added the path to all the Zeek commands to the $PATH environment variable so that the system will know where to find the commands without having to type `/opt/zeek/bin` every time we want to use Zeek. This is only applicable for using the command as the standard user, not as root (like with sudo). This is because we edited the `.bashrc` file of the standard user (user1), not root.
 ### Deliverable 1.1
 * ![image](https://github.com/user-attachments/assets/c242ab9c-31b2-4f19-86a4-1a6ca9e94458)
 ## Capturing and Analyzing Network Traffic
@@ -78,7 +78,25 @@ export PATH
 
 ## Configuring Zeek using ZeekControl
 ### Deliverable 3.1
-### Deliverable 3.1
+* ![image](https://github.com/user-attachments/assets/036d49f8-8eab-4fc2-a889-4d9a4b147d0e)
+### Deliverable 3.2
+* **Print the disk usage stats**
+  * ![image](https://github.com/user-attachments/assets/726b5494-d9a6-4131-8c19-af6ed4fde87b)
+* **What scripts are currently loaded**
+  * ![image](https://github.com/user-attachments/assets/7fe0d4ff-9ca3-4a8f-8b71-bdca459a8c08)
+* **What does the deploy command do**
+  * This starts a running packet capture on the zeek node. This will run in the background, unlike the method we used before.
+* Where is the zeekbase and zeekscriptdir for Zeek
+  * **zeekbase:**
+    * ![image](https://github.com/user-attachments/assets/df33da6f-d4f7-4b94-bbc8-614538c16a5b)
+  * **zeekscriptdir:** 
+    * ![image](https://github.com/user-attachments/assets/14aa1c11-8edb-4792-a25e-d31d921fd160)
+* What is the running version of Zeek
+  * ![image](https://github.com/user-attachments/assets/39d85b74-9347-4919-affe-c90daa7a95fa)
+
+* Where are the logs of Zeek stored
+  * ![image](https://github.com/user-attachments/assets/ba0a85c9-e3fc-450f-88e3-39c8242c87b0)
+
 ## Using Zeek Scripts
 ### Deliverable 4.1
 ### Deliverable 4.2
