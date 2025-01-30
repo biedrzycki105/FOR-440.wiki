@@ -41,7 +41,7 @@ export PATH
 * **smb_mapping.log:** 
   * pass
 
-### Deliverable 2.3
+### Deliverable 2.3 (Pulled directly from my SEC-440 Zeek Lab)
 * **ts:** The timestamp of the packet
 * **uid:** Unique ID given to a packet so that the same packet can be recorded and identified across different Zeek files.
 * **id.orig_h:** Originating host IP address
@@ -64,7 +64,14 @@ export PATH
 * **resp_ip_bytes:** Number of IP layer bytes sent by the responding host
 * **tunnel_parents:** Identifies parent tunnel connections
 
+### On Ubuntu
+* `cat conn.log | zeek-cut id.orig_h id.orig_p id.resp_h id.resp_p proto`
 ### Deliverable 2.4
+* ![image](https://github.com/user-attachments/assets/8c222517-af54-44c7-b9d5-ad60343afb4c)
+* To add the Unique ID and the Duration to the table, just add those headers to the zeek-cut command options
+  * `cat conn.log | zeek-cut uid duration id.orig_h id.orig_p id.resp_h id.resp_p proto`
+* ![image](https://github.com/user-attachments/assets/5adbf558-2d82-43d3-b635-ac427cb79ef0)
+
 ### Deliverable 2.5
 ## Configuring Zeek using ZeekControl
 ### Deliverable 3.1
