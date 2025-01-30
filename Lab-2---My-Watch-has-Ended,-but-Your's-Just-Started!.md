@@ -16,7 +16,7 @@ mkdir ~/traffic
 PATH=$PATH:/opt/zeek/bin
 export PATH
 ```
-* The above steps added the path to all the Zeek commands to the $PATH environment variable so that the system will know where to find the commands without having to type /opt/zeek/bin every time we want to use Zeek
+* The above steps added the path to all the Zeek commands to the $PATH environment variable so that the system will know where to find the commands without having to type `/opt/zeek/bin` every time we want to use Zeek
 ### Deliverable 1.1
 * ![image](https://github.com/user-attachments/assets/c242ab9c-31b2-4f19-86a4-1a6ca9e94458)
 ## Capturing and Analyzing Network Traffic
