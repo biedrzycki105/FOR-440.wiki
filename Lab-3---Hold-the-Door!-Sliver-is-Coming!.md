@@ -77,6 +77,12 @@ ls -lha /var/www/html/files/
   * ![{56EE4A24-6693-4B99-9549-994CD73332E1}](https://github.com/user-attachments/assets/bce9caaa-96c9-4935-89dd-98c029a8844b)
 ### Deliverable 4.2
   * ![{4315D24B-52D6-453B-9F6F-55AFE902C612}](https://github.com/user-attachments/assets/e9a9a6e1-606f-4321-9912-054cd3d6cadf)
+* Use Sliver to spoof a PPID and run cmd.exe:
+  * ![{DCAA71EB-E54A-4FD8-8B6E-6C359BD7D25D}](https://github.com/user-attachments/assets/6d324028-9d2b-40eb-ae94-8a9397596ce0)
+  * ![{488F4712-AD37-4BB9-B486-F62E651C20FD}](https://github.com/user-attachments/assets/12eea794-ab9d-4140-8960-738c69ec444a)
+## Enable Command Line Auditing
+* Run `cmd.exe` as Administrator and follow the steps in the picture to enable auditing of Process Creation
+  * ![{36140718-1E0E-4F29-9D59-ECB1BF2492EC}](https://github.com/user-attachments/assets/8c6c4d02-b947-4fee-8aed-08a353cccb3b)
 
 
 
