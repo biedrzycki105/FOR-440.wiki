@@ -69,7 +69,14 @@ ls -lha /var/www/html/files/
 * ![{1350D7EB-4516-4390-8E75-D3CA5B796384}](https://github.com/user-attachments/assets/afd73a57-a834-447a-b36c-cc004a3267c6)
 * **Note:** The CurrentDirectory field is not normal. If the process was not suspicious, the directory would be `C:\Windows\System32`. Currently `mspaint.exe` is running from the same location that our implant 
   * ![{F9B5B7DB-4345-41F6-8087-4A5D1556B42F}](https://github.com/user-attachments/assets/9840a777-a2f0-451d-beba-e25207a9ae1e)
-* ![{421F2AAD-56AD-4BE4-8D6F-653D8903AFEB}](https://github.com/user-attachments/assets/a7feb511-42d6-4e6f-a2d5-7a77cc4ad351)
+
+* Update the `sysmonconfig.xml` to include Process Creation events coming from `svchost.exe`
+  * ![{0CFBED04-0B6C-4F9A-9CDB-BEC6EED3ACE7}](https://github.com/user-attachments/assets/9a75d6e6-1a69-436b-b9fb-1b7022b48f86)
+
+* Spoof the PID of an `svchost.exe` process that is running from the SAME session as the current user. In this situation we are in Session 1, so the available PIDs to use are 1616 and 3752.
+  * ![{56EE4A24-6693-4B99-9549-994CD73332E1}](https://github.com/user-attachments/assets/bce9caaa-96c9-4935-89dd-98c029a8844b)
+### Deliverable 4.2
+  * ![{421F2AAD-56AD-4BE4-8D6F-653D8903AFEB}](https://github.com/user-attachments/assets/a7feb511-42d6-4e6f-a2d5-7a77cc4ad351)
 
 
 
