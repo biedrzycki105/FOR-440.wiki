@@ -86,6 +86,9 @@ ls -lha /var/www/html/files/
 * ![{43C8B6A7-9257-40FA-B044-521A98ACED4E}](https://github.com/user-attachments/assets/ef824951-f382-4688-a4a1-388092a3e5dc)
 ### Deliverable 5.1
 * ![{D345929C-BAB3-4C8B-8D7C-CE80E15E1A9A}](https://github.com/user-attachments/assets/0aff793f-c89d-48a3-937a-91889c50f2b3)
+### Deliverable 5.2
+* ![{143C233B-FF17-4259-8A3B-7B1B9752C7C2}](https://github.com/user-attachments/assets/ce6278b1-fb5d-4a0a-bf24-ff787a2f0931)
+* ![{0450D381-4463-4EC7-9234-0DDFF7115264}](https://github.com/user-attachments/assets/1437ee63-cc49-469f-acde-ba81a9d1af00)
 
 
 
