@@ -69,6 +69,7 @@ ls -lha /var/www/html/files/
 * ![{1350D7EB-4516-4390-8E75-D3CA5B796384}](https://github.com/user-attachments/assets/afd73a57-a834-447a-b36c-cc004a3267c6)
 * **Note:** The CurrentDirectory field is not normal. If the process was not suspicious, the directory would be `C:\Windows\System32`. Currently `mspaint.exe` is running from the same location that our implant 
   * ![{F9B5B7DB-4345-41F6-8087-4A5D1556B42F}](https://github.com/user-attachments/assets/9840a777-a2f0-451d-beba-e25207a9ae1e)
+* ![{421F2AAD-56AD-4BE4-8D6F-653D8903AFEB}](https://github.com/user-attachments/assets/a7feb511-42d6-4e6f-a2d5-7a77cc4ad351)
 
 
 
