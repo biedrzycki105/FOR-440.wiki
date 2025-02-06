@@ -82,7 +82,10 @@ ls -lha /var/www/html/files/
   * ![{488F4712-AD37-4BB9-B486-F62E651C20FD}](https://github.com/user-attachments/assets/12eea794-ab9d-4140-8960-738c69ec444a)
 ## Enable Command Line Auditing
 * Run `cmd.exe` as Administrator and follow the steps in the picture to enable auditing of Process Creation
-  * ![{36140718-1E0E-4F29-9D59-ECB1BF2492EC}](https://github.com/user-attachments/assets/8c6c4d02-b947-4fee-8aed-08a353cccb3b)
+  * ![{0E43E27A-0DBB-46FE-9D35-773DA946988E}](https://github.com/user-attachments/assets/c6d4b532-c78f-4f6a-8602-779df8e4ca13)
+* ![{43C8B6A7-9257-40FA-B044-521A98ACED4E}](https://github.com/user-attachments/assets/ef824951-f382-4688-a4a1-388092a3e5dc)
+### Deliverable 5.1
+* ![{D345929C-BAB3-4C8B-8D7C-CE80E15E1A9A}](https://github.com/user-attachments/assets/0aff793f-c89d-48a3-937a-91889c50f2b3)
 
 
 
