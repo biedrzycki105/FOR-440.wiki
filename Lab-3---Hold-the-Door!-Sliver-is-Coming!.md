@@ -87,8 +87,31 @@ ls -lha /var/www/html/files/
 ### Deliverable 5.1
 * ![{D345929C-BAB3-4C8B-8D7C-CE80E15E1A9A}](https://github.com/user-attachments/assets/0aff793f-c89d-48a3-937a-91889c50f2b3)
 ### Deliverable 5.2
-* ![{143C233B-FF17-4259-8A3B-7B1B9752C7C2}](https://github.com/user-attachments/assets/ce6278b1-fb5d-4a0a-bf24-ff787a2f0931)
-* ![{0450D381-4463-4EC7-9234-0DDFF7115264}](https://github.com/user-attachments/assets/1437ee63-cc49-469f-acde-ba81a9d1af00)
+* Edit the Sysmon config to exclude Process Access events from `procexp64.exe`
+  * ![{0450D381-4463-4EC7-9234-0DDFF7115264}](https://github.com/user-attachments/assets/1437ee63-cc49-469f-acde-ba81a9d1af00)
+  * ![{143C233B-FF17-4259-8A3B-7B1B9752C7C2}](https://github.com/user-attachments/assets/ce6278b1-fb5d-4a0a-bf24-ff787a2f0931)
+
+## Process Injection
+* Upload the beacon
+  * ![{F4E41FFA-5319-4F92-8911-DC807F47CA04}](https://github.com/user-attachments/assets/ab9a1503-c0f9-4d1d-b873-b840587c0e29)
+### Q&A: Why did we upload the beacon.exe to the C:\Users\Public directory?
+* The Public folder is a folder that is accessible by anyone that uses that physical machine. Since we uploaded the beacon with the name OneDrive.exe, it is more likely that someone will click on it. We are not targeting one individual. We are essentially sending out bait and hoping an unsuspecting user bites. 
+### Deliverable 6.1
+* ![{FC518020-CE49-4E83-8C46-87EFED0EE2BE}](https://github.com/user-attachments/assets/2547b422-a74f-43dd-b227-4d056ca8d27a)
+* ![{4D7A099D-10AB-4F40-8B73-367AEB630F45}](https://github.com/user-attachments/assets/b2fb6e74-4ae3-4691-be59-c92f4799cf62)
+### Deliverable 6.2
+* ![{CCF666A3-B90F-48A9-9A18-6D32FCD8F586}](https://github.com/user-attachments/assets/0e9a202e-95fb-4ac8-9aea-746ebf4557dc)
+* ![{95B0B241-484E-4DF1-980F-60AB52D610D6}](https://github.com/user-attachments/assets/24ddce41-6b4c-43e6-9f26-9427dc7eb9f9)
+* ![{FA4F9B84-1B1F-44BC-8724-312E20A72C59}](https://github.com/user-attachments/assets/b76fdc01-dbe1-40b4-bf34-db15f8cb3d47)
+### Deliverable 6.3
+* ![{2D845E4B-9210-495E-9A9B-BE501B93E931}](https://github.com/user-attachments/assets/f1d13464-69a8-46f3-b886-2806f13f711b)
+
+## Reflection
+* This lab was very fun. Sliver C2 was my favorite lab in SEC-440 and this lab is certainly my favorite in this class so far. I enjoyed that the lab was very easy to follow, but if you took just a few extra moments to realize what is happening, you see some very cool things that aren't listed in the lab. For example, Sam and I recognized that the CurrentDirectory field in Event Viewer will show the directory where the implant is stored regardless of if you spoof your PID or not. Another cool thing that was not mentioned in the lab, but I had fun exploring was the difference between the beacon session and the implant session. The implant session will have a permanent and consistent network connection to the target. This can raise some suspicion. The beacon session, on the other hand, will communicate in intervals so that it looks less suspicious. The downside to that is that beacons will not run your commands immediately if there is no active network session. The commands will wait in a queue until the next time the beacon checks in.  
+
+
+
+
 
 
 
