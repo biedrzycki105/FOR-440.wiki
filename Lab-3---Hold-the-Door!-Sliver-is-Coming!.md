@@ -60,9 +60,16 @@ ls -lha /var/www/html/files/
 * ![{3C823312-657F-4679-B95E-1700C9F165FC}](https://github.com/user-attachments/assets/1590b47b-4694-4bc3-be0d-e84bb1cb9756)
 ## PPID Spoofing
 * On Sliver, use the `ps` command to locate `explorer.exe`. We are going to find its PID and spoof it so that the process we execute appears to have explorer.exe as its Parent Process, rather than our implant. We want our implant to go unnoticed, and if our implant starts running different applications, that will raise suspicion. 
-* ![{467938E4-7FFC-4827-8F46-CD8DF8F6FA33}](https://github.com/user-attachments/assets/3e607fc7-5c18-449a-895e-ebfc5c82b75f)
-* ![{3A9F551F-77DD-401C-A8E1-154C9CA24249}](https://github.com/user-attachments/assets/30035202-0946-489b-8273-fa11461ed0f3)
+  * ![{1702ED49-E5A3-4CAD-8DAA-36C5D0FCDC14}](https://github.com/user-attachments/assets/4d7d1ca9-59ec-4995-9b96-505f0a0516ab)
+  * ![{F30E437E-0647-4564-9C09-3E10082AA695}](https://github.com/user-attachments/assets/e167a5f8-cef5-420c-834e-3cc8747f7b75)
+* Also we have to edit our Sysmon configuration to ignore ProcessExplorer. This will prevent a flood of Sysmon events related to ProcessExplorer.
+  * ![{467938E4-7FFC-4827-8F46-CD8DF8F6FA33}](https://github.com/user-attachments/assets/3e607fc7-5c18-449a-895e-ebfc5c82b75f)
+  * ![{3A9F551F-77DD-401C-A8E1-154C9CA24249}](https://github.com/user-attachments/assets/30035202-0946-489b-8273-fa11461ed0f3)
 ### Deliverable 4.1
 * ![{1350D7EB-4516-4390-8E75-D3CA5B796384}](https://github.com/user-attachments/assets/afd73a57-a834-447a-b36c-cc004a3267c6)
+* **Note:** The CurrentDirectory field is not normal. If the process was not suspicious, the directory would be `C:\Windows\System32`. Currently `mspaint.exe` is running from the same location that our implant 
+  * ![{F9B5B7DB-4345-41F6-8087-4A5D1556B42F}](https://github.com/user-attachments/assets/9840a777-a2f0-451d-beba-e25207a9ae1e)
+
+
 
 
